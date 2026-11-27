@@ -1,0 +1,6 @@
+# Block Havoc: Cell Blast Puzzle (com.kaps.block_havoc)
+# Hosted at: https://kalpeshn.github.io/block-havoc-docs/app-ads.txt
+# Play / AdMob developer website must match this docs site base URL.
+ownerdomain=kalpeshn.github.io
+google.com, pub-3254995781531257, DIRECT, f08c47fec0942fa0
+unity.com, 13469974733998, DIRECT, 96cabb5fbdde37a7

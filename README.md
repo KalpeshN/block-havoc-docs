@@ -5,10 +5,11 @@ Public URLs for **Block Havoc: Cell Blast Puzzle** (`com.kaps.block_havoc`). The
 **GitHub:** https://github.com/KalpeshN/block-havoc-docs  
 **GitHub Pages:** https://kalpeshn.github.io/block-havoc-docs/
 
-| Page | Play Console |
+| Page | Play Console / ads |
 |------|----------------|
 | [privacy-policy.html](https://kalpeshn.github.io/block-havoc-docs/privacy-policy.html) | App content → Privacy policy |
 | [terms-of-service.html](https://kalpeshn.github.io/block-havoc-docs/terms-of-service.html) | Trader declaration / App content → Terms of Service (when trader) |
+| [app-ads.txt](https://kalpeshn.github.io/block-havoc-docs/app-ads.txt) | AdMob / Unity authorized sellers (developer website must match this site) |
 
 Support: batakda@gmail.com
 
